@@ -1,74 +1,44 @@
-.page {
-  min-height: 100vh;
-  padding: 56rpx 36rpx 40rpx;
-  display: flex;
-  flex-direction: column;
-}
-
 .hero {
-  padding: 54rpx 12rpx 48rpx;
+  padding: 48rpx 12rpx;
 }
-
 .eyebrow {
   display: block;
-  margin-bottom: 22rpx;
-  color: #4778d0;
+  color: #5267d8;
   font-size: 22rpx;
-  font-weight: 700;
   letter-spacing: 3rpx;
+  margin-bottom: 24rpx;
 }
-
 .title {
   display: block;
-  color: #17233b;
-  font-size: 48rpx;
+  font-size: 44rpx;
   font-weight: 700;
+  margin-bottom: 18rpx;
 }
-
-.subtitle {
+.description {
   display: block;
-  margin-top: 20rpx;
-  color: #687386;
+  color: #697386;
   font-size: 28rpx;
   line-height: 1.6;
 }
-
-.card {
-  padding: 40rpx 32rpx;
-  border-radius: 24rpx;
+.panel {
   background: #ffffff;
-  box-shadow: 0 12rpx 36rpx rgba(28, 48, 80, 0.07);
+  border-radius: 24rpx;
+  padding: 36rpx;
+  box-shadow: 0 10rpx 36rpx rgba(25, 35, 70, 0.06);
 }
-
-.card-title {
+.counter-label, .hint {
   display: block;
-  color: #202b3c;
-  font-size: 34rpx;
-  font-weight: 600;
-}
-
-.card-description {
-  display: block;
-  margin: 16rpx 0 32rpx;
-  color: #788397;
+  color: #697386;
   font-size: 26rpx;
 }
-
-.primary-button {
-  border-radius: 14rpx;
-  background: #2767d8;
-  color: #ffffff;
-  font-size: 28rpx;
+.counter {
+  display: block;
+  font-size: 72rpx;
+  font-weight: 700;
+  margin: 18rpx 0 30rpx;
 }
-
-.primary-button::after {
-  border: none;
-}
-
-.footer {
-  margin-top: auto;
-  padding-top: 56rpx;
-  color: #9aa3b2;
-  font-size: 22rpx;
+.hint {
+  margin-top: 22rpx;
   text-align: center;
+  font-size: 23rpx;
 }
