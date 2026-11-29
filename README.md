@@ -2,22 +2,32 @@
 
 微信小程序起始專案。
 
-## 專案目標
+## 專案狀態
 
-建立一個可逐步開發、測試及部署的微信小程序專案。
+- [x] 建立小程序基本目錄與設定檔
+- [x] 建立首頁（WXML、WXSS、JavaScript）
+- [x] 加入首頁按鈕互動
+- [ ] 使用微信開發者工具編譯及預覽
+- [ ] 真機測試
 
-## 開發計畫
+## 專案結構
 
-- [ ] 建立小程序基本目錄與設定檔
-- [ ] 建立首頁（WXML、WXSS、JavaScript）
-- [ ] 加入頁面導覽與基本互動
-- [ ] 使用微信開發者工具測試
+```text
+.
+├── app.js
+├── app.json
+├── app.wxss
+├── project.config.json
+├── sitemap.json
+└── pages/
+    └── index/
+        ├── index.js
+        ├── index.json
+        ├── index.wxml
+        └── index.wxss
+```
 
-## Repository
+## 開發
 
-- GitHub：`karsonone/wechat-miniapp-starter`
-- 預設分支：`main`
-
-## 說明
-
-目前此 Repository 先建立專案說明文件；後續會逐步加入小程序程式碼與設定。
+使用微信開發者工具匯入本 Repository，專案目錄選擇此資料夾。
+目前使用 touristappid 作為開發佔位值；正式測試及發布前，請換成你自己的小程序 AppID。
