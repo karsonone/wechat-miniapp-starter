@@ -1,0 +1,10 @@
+{
+  "name": "wechat-miniapp-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter project for a WeChat Mini Program",
+  "scripts": {
+    "test": "npm run validate",
+    "validate": "node scripts/validate.js && node --check app.js && node --check pages/index/index.js"
+  }
+}
