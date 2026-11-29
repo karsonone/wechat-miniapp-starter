@@ -1,11 +1,10 @@
 Page({
   data: {
-    buttonText: '點擊測試互動'
+    title: "你好，微信小程序！",
+    description: "你的第一個小程序專案已經啟動。",
+    count: 0
   },
-
   handleTap() {
-    this.setData({
-      buttonText: '成功！按鈕運作正常'
-    });
+    this.setData({ count: this.data.count + 1 });
   }
 });
