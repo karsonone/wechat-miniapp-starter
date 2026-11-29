@@ -1,15 +1,13 @@
-<view class="page">
+<view class="container">
   <view class="hero">
     <text class="eyebrow">WECHAT MINI PROGRAM</text>
-    <text class="title">你好，歡迎使用</text>
-    <text class="subtitle">你的第一個微信小程序已經啟動。</text>
+    <text class="title">{{title}}</text>
+    <text class="description">{{description}}</text>
   </view>
-
-  <view class="card">
-    <text class="card-title">專案已就緒</text>
-    <text class="card-description">這是一個可繼續擴充的首頁範例。</text>
-    <button class="primary-button" bindtap="handleTap">{{buttonText}}</button>
+  <view class="panel">
+    <text class="counter-label">按鈕測試</text>
+    <text class="counter">{{count}}</text>
+    <button type="primary" bindtap="handleTap">點我測試</button>
+    <text class="hint">每按一次，數字會增加 1。</text>
   </view>
-
-  <text class="footer">WeChat Miniapp Starter</text>
 </view>
