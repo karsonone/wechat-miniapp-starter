@@ -1,8 +1,6 @@
 {
+  "desc": "Sitemap configuration",
   "rules": [
-    {
-      "action": "allow",
-      "page": "*"
-    }
+    { "action": "allow", "page": "*" }
   ]
 }
