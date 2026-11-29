@@ -1,0 +1,39 @@
+name: Validate Miniapp Starter
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate JSON configuration
+        run: |
+          node -e "for (const f of ['app.json','project.config.json','sitemap.json']) { JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('Valid JSON:', f); }"
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check pages/index/index.js
+
+      - name: Check required mini program files
+        run: |
+          test -s app.js
+          test -s app.json
+          test -s app.wxss
+          test -s sitemap.json
+          test -s project.config.json
+          test -s pages/index/index.wxml
+          test -s pages/index/index.js
+          test -s pages/index/index.wxss
+          echo "All required mini program files exist."
