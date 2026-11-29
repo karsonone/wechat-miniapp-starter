@@ -1,5 +1,5 @@
 App({
   onLaunch() {
-    console.log('WeChat Miniapp launched');
+    console.log("WeChat Mini Program started");
   }
 });
